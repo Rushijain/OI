@@ -1,0 +1,23 @@
+{
+  "records": {
+    "expiryDates": ["24-Apr-2024", "30-May-2024"],
+    "underlyingValue": 2500.5,
+    "data": [
+      {
+        "strikePrice": 2400,
+        "CE": { "openInterest": 100, "totalTradedVolume": 10, "impliedVolatility": "15.0" },
+        "PE": { "openInterest": 200, "totalTradedVolume": 5, "impliedVolatility": "14.0" }
+      },
+      {
+        "strikePrice": 2500,
+        "CE": { "openInterest": 1000, "totalTradedVolume": 100, "impliedVolatility": "16.0" },
+        "PE": { "openInterest": 500, "totalTradedVolume": 50, "impliedVolatility": "15.0" }
+      },
+      {
+        "strikePrice": 2600,
+        "CE": { "openInterest": 50, "totalTradedVolume": 1, "impliedVolatility": "17.0" },
+        "PE": { "openInterest": 800, "totalTradedVolume": 2, "impliedVolatility": "16.0" }
+      }
+    ]
+  }
+}
